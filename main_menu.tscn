@@ -1,0 +1,85 @@
+[gd_scene load_steps=6 format=3 uid="uid://d4i6ibdsmh4n0"]
+
+[ext_resource type="Script" uid="uid://dqwj4mn8g4jck" path="res://main_menu.gd" id="1"]
+[ext_resource type="Texture2D" uid="uid://b3yq5oixupww4" path="res://textury/prostredi/menu.jpg" id="2"]
+[ext_resource type="FontFile" uid="uid://bi0huch3457x5" path="res://the-grenhil-rough/Grenhil.otf" id="3"]
+[ext_resource type="AudioStream" uid="uid://durt450jok5sd" path="res://zvuky/ambient.mp3" id="4"]
+[ext_resource type="AudioStream" uid="uid://bhl1fqqiautf6" path="res://zvuky/tlacitko.mp3" id="5"]
+
+[node name="main_menu" type="Control"]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 300.0
+offset_bottom = 400.0
+grow_horizontal = 2
+grow_vertical = 2
+scale = Vector2(0.500946, 0.5)
+script = ExtResource("1")
+
+[node name="TextureRect" type="TextureRect" parent="."]
+layout_mode = 1
+offset_right = 612.0
+offset_bottom = 818.0
+scale = Vector2(0.489015, 0.489066)
+texture = ExtResource("2")
+
+[node name="Label" type="Label" parent="TextureRect"]
+layout_mode = 0
+offset_top = 765.0
+offset_right = 206.0
+offset_bottom = 814.0
+theme_override_font_sizes/font_size = 30
+text = "V 1.0 (neni to upe vončo)"
+
+[node name="tlacitka" type="VBoxContainer" parent="."]
+layout_mode = 1
+offset_left = 52.0
+offset_top = 168.0
+offset_right = 284.0
+offset_bottom = 219.0
+scale = Vector2(0.812666, 1.49297)
+theme_override_constants/separation = 11
+alignment = 1
+
+[node name="hrat" type="Button" parent="tlacitka"]
+layout_mode = 2
+theme_override_colors/font_hover_color = Color(0, 0, 0, 1)
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_fonts/font = ExtResource("3")
+theme_override_font_sizes/font_size = 25
+text = "Hrát"
+flat = true
+
+[node name="skore" type="Button" parent="tlacitka"]
+layout_mode = 2
+theme_override_colors/font_hover_color = Color(0, 0, 0, 1)
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_fonts/font = ExtResource("3")
+theme_override_font_sizes/font_size = 25
+text = "Skóre"
+flat = true
+expand_icon = true
+
+[node name="ukoncit" type="Button" parent="tlacitka"]
+layout_mode = 2
+theme_override_colors/font_hover_color = Color(0, 0, 0, 1)
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_fonts/font = ExtResource("3")
+theme_override_font_sizes/font_size = 25
+text = "Ukončit"
+flat = true
+expand_icon = true
+
+[node name="Panel" type="VBoxContainer" parent="."]
+layout_mode = 1
+anchors_preset = -1
+offset_right = 47.0
+offset_bottom = 99.84
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="amb" type="AudioStreamPlayer2D" parent="."]
+stream = ExtResource("4")
+
+[node name="klik" type="AudioStreamPlayer2D" parent="."]
+stream = ExtResource("5")

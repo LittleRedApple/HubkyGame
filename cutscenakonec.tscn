@@ -1,0 +1,6 @@
+[gd_scene load_steps=2 format=3 uid="uid://bf74eiqagjjpu"]
+
+[ext_resource type="Script" uid="uid://do0oonpy2mps" path="res://cutscenakonec.gd" id="1"]
+
+[node name="cutscenakonec" type="CanvasLayer"]
+script = ExtResource("1")

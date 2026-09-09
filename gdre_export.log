@@ -1,0 +1,33 @@
+GDRE Tools v2.6.0
+Windows 10.0.19045, NVIDIA GeForce GTX 1050, vulkan
+Opening file: C:/Users/filip/Plocha/Hubky.exe
+Loaded 144 imported files
+Detected Engine Version: 4.4.1
+Detected Bytecode Revision: 4.3.0-stable (77af6ca)
+Verified 293 files, no errors detected!
+Extracted 293 files, no errors detected!
+Saved project config.
+
+
+********************************EXPORT REPORT********************************
+
+Totals:                                 
+Decompiled scripts:                     10
+Scripts not decompiled:                 0
+Imported resources for export session:  144
+Successfully converted:                 144
+Lossy:                                  3
+Rewrote metadata:                       125
+Non-importable conversions:             0
+Not converted:                          0
+Failed conversions:                     0
+-------------
+
+
+
+------------------------------------------------------------------------------------
+
+Use Godot editor version 4.4.1 to edit the project.
+
+*******************************************************************************
+
